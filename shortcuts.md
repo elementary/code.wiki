@@ -16,6 +16,8 @@ Action | Shortcut
 ------ | --------
 New | `Ctrl` `n`
 Duplicate | `Ctrl` `d`
+Next | `Ctrl``tab`
+Previous | `Ctrl` `Shift` `tab`
 
 ### Current Document
 Action | Shortcut
