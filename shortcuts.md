@@ -54,11 +54,20 @@ To Upper Case | `Ctrl` `u`
 To Lower Case | `Ctrl` `l`
 Show Replace Tool | `Ctrl` `r`
 
-### Plugins - Word Completion
+### Plugins - Markdown Actions
+
 Action | Shortcut
 ------ | --------
-Rebuild word list | `Ctrl` `\`
-Activate | `Enter` *or* `Tab`
+Bold | `Ctrl` `Shift` `b`
+Italics/Emphasis | `Ctrl` `Shift` `i`
+Insert Link | `Ctrl` `Shift` `k`
+
+### Plugins - Terminal
+Action | Shortcut
+------ | --------
+Increase Terminal Fontsize | `Ctrl` `+` *or* `Ctrl` `=`
+Decrease Terminal Fontsize | `Ctrl` `-`
+Default Terminal Fontsize | `Ctrl` `0`
 
 ### Plugins - Vim Emulation
 Action | Shortcut
@@ -92,10 +101,8 @@ Insert n char ahead | `a`
 Cursor n words ahead | `e`
 Goto Line n | `g`
 
-### Plugins - Terminal
+### Plugins - Word Completion
 Action | Shortcut
 ------ | --------
-Increase Terminal Fontsize | `Ctrl` `+` *or* `Ctrl` `=`
-Decrease Terminal Fontsize | `Ctrl` `-`
-Default Terminal Fontsize | `Ctrl` `0`
-
+Rebuild word list | `Ctrl` `\`
+Activate | `Enter` *or* `Tab`
